@@ -19,7 +19,7 @@ of your web page.&nbsp;
 Use the element's `id` to indicate the name of the template.&nbsp;
 Enclose data fields in double tildes `~~`.
 
-### 1. HTML for book template
+### 1. HTML for Book Template
 ```html
 <h1>Featured Books</h1>
 <section class=books>
@@ -33,7 +33,7 @@ Enclose data fields in double tildes `~~`.
 Then call the `dna.clone()` function to insert a copy of the template into the DOM.&nbsp;
 The supplied JSON data object populates the fields of the template.
 
-### 2. JavaScript call to add book node
+### 2. JavaScript Call to Add Book Node
 ```javascript
 dna.clone('book', { title: 'The DOM', author: 'Jan' });
 ```
@@ -41,7 +41,7 @@ dna.clone('book', { title: 'The DOM', author: 'Jan' });
 The new clone element replaces the template.&nbsp;
 The original template is detached from the DOM and kept for additional cloning.
 
-### 3. Resulting HTML with clone
+### 3. Resulting HTML with Clone
 ```html
 <h1>Featured Books</h1>
 <section class=books>
