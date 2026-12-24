@@ -1051,6 +1051,8 @@
       <p class=api-description>
          Generates a copy of the template and populates the fields, attributes, and
          classes from the supplied data.
+         When cloning a <a href=#structure-nested-template>nested template</a>, pass the
+         parent clone as the <code>container</code> option.
       </p>
       <div class=api-parameters>
          Parameters:
@@ -1065,7 +1067,7 @@
                   {% render 'src/manual/templates/options/clones.html',    default: 1 %}
                   {% render 'src/manual/templates/options/html.html',      default: false %}
                   {% render 'src/manual/templates/options/empty.html',     default: false %}
-                  {% render 'src/manual/templates/options/holder.html',    default: 'null' %}
+                  {% render 'src/manual/templates/options/container.html', default: 'null' %}
                   {% render 'src/manual/templates/options/transform.html', default: 'null' %}
                   {% render 'src/manual/templates/options/callback.html',  default: 'null' %}
                </ul>
